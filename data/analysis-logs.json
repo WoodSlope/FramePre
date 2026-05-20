@@ -1,0 +1,1332 @@
+[
+  {
+    "id": "a75ff90d-e040-49bf-8921-970ca1e2ecdd",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "task_profile": {
+      "task_types": "写作 / 运营",
+      "industries": "本地生活 / 内容媒体",
+      "output_forms": "未明确",
+      "platforms": "小红书",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 97,
+        "score": 157,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 71,
+        "score": 74,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 63,
+        "score": 63,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 55,
+        "score": 53,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 20,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T14:02:08.978Z"
+  },
+  {
+    "id": "f12a019c-d3c7-4cd8-ab22-5bba3c9745f6",
+    "task_hash": "2e869cea3c3a153ecce2f7bd",
+    "task_profile": {
+      "task_types": "数据",
+      "industries": "软件产品",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "从 0 到 1 / 审阅分析",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 97,
+        "score": 43,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 80,
+        "score": 32,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "合同风险分析",
+        "confidence": 62,
+        "score": 20,
+        "risk_level": "高",
+        "workflow_id": "contract-risk-review"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 54,
+        "score": 17,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 49,
+        "score": 16,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      }
+    ],
+    "selected_workflow_id": "prd-writing",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:51:21.519Z"
+  },
+  {
+    "id": "9597fe87-4cfa-41ec-8718-d405aae5b69c",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "task_profile": {
+      "task_types": "写作 / 运营",
+      "industries": "本地生活 / 内容媒体",
+      "output_forms": "未明确",
+      "platforms": "小红书",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 97,
+        "score": 157,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 71,
+        "score": 74,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 63,
+        "score": 63,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 55,
+        "score": 53,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 20,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:50:38.713Z"
+  },
+  {
+    "id": "7e1c33c8-c91b-44d5-9caa-a814950fe647",
+    "task_hash": "f926e5de18d206ff95d2eff6",
+    "task_profile": {
+      "task_types": "视频 / 运营",
+      "industries": "内容媒体",
+      "output_forms": "视频",
+      "platforms": "抖音",
+      "workflow_stages": "从 0 到 1",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 97,
+        "score": 176,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 73,
+        "score": 89,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 67,
+        "score": 82,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 55,
+        "score": 57,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 38,
+        "score": 9,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "short-video-account",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:50:06.470Z"
+  },
+  {
+    "id": "297e8374-94a0-4085-af28-59cda3eba276",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "task_profile": {
+      "task_types": "写作 / 运营",
+      "industries": "本地生活 / 内容媒体",
+      "output_forms": "未明确",
+      "platforms": "小红书",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 97,
+        "score": 157,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 71,
+        "score": 74,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 63,
+        "score": 63,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 55,
+        "score": 53,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 20,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:50:02.069Z"
+  },
+  {
+    "id": "35717b93-9d88-47ab-9175-76ed1410b6cf",
+    "task_hash": "49e855403c19d01918e33af3",
+    "task_profile": {
+      "task_types": "运营",
+      "industries": "未明确",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 96,
+        "score": 31,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 90,
+        "score": 30,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 83,
+        "score": 28,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 79,
+        "score": 28,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:46:42.832Z"
+  },
+  {
+    "id": "52b47588-7df6-45e5-8ffa-b66683f4ec3a",
+    "task_hash": "228614316b3edf8bec15f54d",
+    "task_profile": {
+      "task_types": "法律",
+      "industries": "法律商务",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "审阅分析",
+      "budget_preferences": "未明确",
+      "risk_level": "高",
+      "risk_hits": [
+        "合同"
+      ]
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "合同风险分析",
+        "confidence": 97,
+        "score": 131,
+        "risk_level": "高",
+        "workflow_id": "contract-risk-review"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 41,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "contract-risk-review",
+    "risk_level": "高",
+    "created_at": "2026-05-20T13:46:04.329Z"
+  },
+  {
+    "id": "5b792576-9725-4395-93aa-0779fa1756af",
+    "task_hash": "111c168c921b483b28bc844a",
+    "task_profile": {
+      "task_types": "视频 / 运营",
+      "industries": "电商",
+      "output_forms": "视频 / 文字 / 图片",
+      "platforms": "淘宝 / 抖音",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 97,
+        "score": 214,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 86,
+        "score": 158,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 65,
+        "score": 90,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 57,
+        "score": 73,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 38,
+        "score": 21,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:45:14.368Z"
+  },
+  {
+    "id": "345f4c5d-59fa-49c6-a0bf-76d51ed82a5a",
+    "task_hash": "49e855403c19d01918e33af3",
+    "task_profile": {
+      "task_types": "运营",
+      "industries": "未明确",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 96,
+        "score": 31,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 90,
+        "score": 30,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 83,
+        "score": 28,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 79,
+        "score": 28,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:43:03.718Z"
+  },
+  {
+    "id": "cdccae8d-35a3-431c-b403-e7dfab587216",
+    "task_hash": "f926e5de18d206ff95d2eff6",
+    "task_profile": {
+      "task_types": "视频 / 运营",
+      "industries": "内容媒体",
+      "output_forms": "视频",
+      "platforms": "抖音",
+      "workflow_stages": "从 0 到 1",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 97,
+        "score": 176,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 73,
+        "score": 89,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 67,
+        "score": 82,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 55,
+        "score": 57,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 38,
+        "score": 9,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "short-video-account",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:43:03.641Z"
+  },
+  {
+    "id": "f7889fab-b080-4edd-952f-0576b9b21e3a",
+    "task_hash": "52aa4f4d9ff4d19e42bc690d",
+    "task_profile": {
+      "task_types": "未明确",
+      "industries": "品牌",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "从 0 到 1",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 97,
+        "score": 73,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 54,
+        "score": 16,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 50,
+        "score": 16,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 43,
+        "score": 13,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 39,
+        "score": 13,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "brand-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:43:03.532Z"
+  },
+  {
+    "id": "23567b7d-f2b9-4769-92df-c6ba3fdd0d24",
+    "task_hash": "6308e7047bef9bf94ac4a537",
+    "task_profile": {
+      "task_types": "编程",
+      "industries": "未明确",
+      "output_forms": "代码",
+      "platforms": "未明确",
+      "workflow_stages": "排查修复",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "代码报错排查",
+        "confidence": 97,
+        "score": 155,
+        "risk_level": "中",
+        "workflow_id": "code-debugging"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 41,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "code-debugging",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:43:03.461Z"
+  },
+  {
+    "id": "9b3e6bf9-2a7f-47a0-9641-a5ef3dba2e76",
+    "task_hash": "228614316b3edf8bec15f54d",
+    "task_profile": {
+      "task_types": "法律",
+      "industries": "法律商务",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "审阅分析",
+      "budget_preferences": "未明确",
+      "risk_level": "高",
+      "risk_hits": [
+        "合同"
+      ]
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "合同风险分析",
+        "confidence": 97,
+        "score": 131,
+        "risk_level": "高",
+        "workflow_id": "contract-risk-review"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 41,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "contract-risk-review",
+    "risk_level": "高",
+    "created_at": "2026-05-20T13:43:03.374Z"
+  },
+  {
+    "id": "3553089a-df6f-451b-bb1f-832fad868543",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "task_profile": {
+      "task_types": "写作 / 运营",
+      "industries": "本地生活 / 内容媒体",
+      "output_forms": "未明确",
+      "platforms": "小红书",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 97,
+        "score": 157,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 71,
+        "score": 74,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 63,
+        "score": 63,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 55,
+        "score": 53,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 20,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:43:03.305Z"
+  },
+  {
+    "id": "9f1ef691-6df5-4c0d-973a-4d25fc56e82c",
+    "task_hash": "111c168c921b483b28bc844a",
+    "task_profile": {
+      "task_types": "视频 / 运营",
+      "industries": "电商",
+      "output_forms": "视频 / 文字 / 图片",
+      "platforms": "淘宝 / 抖音",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 97,
+        "score": 214,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 86,
+        "score": 158,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 65,
+        "score": 90,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 57,
+        "score": 73,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 38,
+        "score": 21,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:43:03.249Z"
+  },
+  {
+    "id": "39db5ee7-6ee5-440a-bb93-fe94072ebb69",
+    "task_hash": "49e855403c19d01918e33af3",
+    "task_profile": {
+      "task_types": "运营",
+      "industries": "未明确",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 96,
+        "score": 31,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 90,
+        "score": 30,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 83,
+        "score": 28,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 79,
+        "score": 28,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:41:48.955Z"
+  },
+  {
+    "id": "f3d10d2e-f1d8-4718-9794-5b07417c0784",
+    "task_hash": "f926e5de18d206ff95d2eff6",
+    "task_profile": {
+      "task_types": "视频 / 运营",
+      "industries": "内容媒体",
+      "output_forms": "视频",
+      "platforms": "抖音",
+      "workflow_stages": "从 0 到 1",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 97,
+        "score": 176,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 73,
+        "score": 89,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 67,
+        "score": 82,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 55,
+        "score": 57,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 38,
+        "score": 9,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "short-video-account",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:41:48.865Z"
+  },
+  {
+    "id": "1ef9a882-59e4-4e63-ae42-2dee14416ebc",
+    "task_hash": "52aa4f4d9ff4d19e42bc690d",
+    "task_profile": {
+      "task_types": "未明确",
+      "industries": "品牌",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "从 0 到 1",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 97,
+        "score": 73,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 54,
+        "score": 16,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 50,
+        "score": 16,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 43,
+        "score": 13,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 39,
+        "score": 13,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "brand-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:41:48.762Z"
+  },
+  {
+    "id": "6ed5c6b6-d9f0-497d-8b09-0deb61117d77",
+    "task_hash": "6308e7047bef9bf94ac4a537",
+    "task_profile": {
+      "task_types": "编程",
+      "industries": "未明确",
+      "output_forms": "代码",
+      "platforms": "未明确",
+      "workflow_stages": "排查修复",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "代码报错排查",
+        "confidence": 97,
+        "score": 155,
+        "risk_level": "中",
+        "workflow_id": "code-debugging"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 41,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "code-debugging",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:41:48.653Z"
+  },
+  {
+    "id": "23daab7a-fb03-4f63-9abd-b3afda4b414d",
+    "task_hash": "228614316b3edf8bec15f54d",
+    "task_profile": {
+      "task_types": "法律",
+      "industries": "法律商务",
+      "output_forms": "未明确",
+      "platforms": "未明确",
+      "workflow_stages": "审阅分析",
+      "budget_preferences": "未明确",
+      "risk_level": "中",
+      "risk_hits": [
+        "合同"
+      ]
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "合同风险分析",
+        "confidence": 97,
+        "score": 119,
+        "risk_level": "高",
+        "workflow_id": "contract-risk-review"
+      },
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 41,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 4,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "contract-risk-review",
+    "risk_level": "高",
+    "created_at": "2026-05-20T13:41:48.529Z"
+  },
+  {
+    "id": "222d529a-e56a-4bb2-8094-98ba74a67dae",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "task_profile": {
+      "task_types": "写作 / 运营",
+      "industries": "本地生活 / 内容媒体",
+      "output_forms": "未明确",
+      "platforms": "小红书",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 97,
+        "score": 157,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 71,
+        "score": 74,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 63,
+        "score": 63,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 55,
+        "score": 53,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 38,
+        "score": 20,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:41:48.418Z"
+  },
+  {
+    "id": "ba249c7b-69c2-45a4-b4c7-df663c7aec1b",
+    "task_hash": "111c168c921b483b28bc844a",
+    "task_profile": {
+      "task_types": "视频 / 运营",
+      "industries": "电商",
+      "output_forms": "视频",
+      "platforms": "淘宝 / 抖音",
+      "workflow_stages": "未明确",
+      "budget_preferences": "未明确",
+      "risk_level": "低",
+      "risk_hits": []
+    },
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 97,
+        "score": 180,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 87,
+        "score": 139,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      },
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 59,
+        "score": 58,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 49,
+        "score": 41,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:41:48.235Z"
+  },
+  {
+    "id": "aa8fa983-cd08-4fdc-a752-c076f0f400ee",
+    "task_hash": "f926e5de18d206ff95d2eff6",
+    "inferred_scenes": [
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 74,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      }
+    ],
+    "selected_workflow_id": "short-video-account",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:41:07.054Z"
+  },
+  {
+    "id": "7151c39d-48ee-46a6-a529-c63327f5bd0e",
+    "task_hash": "52aa4f4d9ff4d19e42bc690d",
+    "inferred_scenes": [
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 78,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      }
+    ],
+    "selected_workflow_id": "brand-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:41:06.973Z"
+  },
+  {
+    "id": "8e60bc45-44d9-4e3a-b11b-acb593a7c532",
+    "task_hash": "6308e7047bef9bf94ac4a537",
+    "inferred_scenes": [
+      {
+        "scene_name": "代码报错排查",
+        "confidence": 96,
+        "risk_level": "中",
+        "workflow_id": "code-debugging"
+      }
+    ],
+    "selected_workflow_id": "code-debugging",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:41:06.879Z"
+  },
+  {
+    "id": "6d0d3754-589f-4281-9cd7-b61f65892667",
+    "task_hash": "228614316b3edf8bec15f54d",
+    "inferred_scenes": [
+      {
+        "scene_name": "合同风险分析",
+        "confidence": 74,
+        "risk_level": "高",
+        "workflow_id": "contract-risk-review"
+      }
+    ],
+    "selected_workflow_id": "contract-risk-review",
+    "risk_level": "高",
+    "created_at": "2026-05-20T13:41:06.801Z"
+  },
+  {
+    "id": "5c6546b7-28e5-4fd3-9480-886a655341e5",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 87,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:41:06.737Z"
+  },
+  {
+    "id": "d1e17847-026e-4c59-83cf-94157a05be42",
+    "task_hash": "111c168c921b483b28bc844a",
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 96,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 55,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:41:06.682Z"
+  },
+  {
+    "id": "9fb18d37-6548-4177-913d-695961a182bc",
+    "task_hash": "f926e5de18d206ff95d2eff6",
+    "inferred_scenes": [
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 74,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      }
+    ],
+    "selected_workflow_id": "short-video-account",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:34:40.218Z"
+  },
+  {
+    "id": "ffdc862a-b0ef-40f3-ac50-5474a72a7de8",
+    "task_hash": "0f49558aeb6dae82a8448460",
+    "inferred_scenes": [
+      {
+        "scene_name": "产品需求文档",
+        "confidence": 62,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      },
+      {
+        "scene_name": "新品牌启动",
+        "confidence": 55,
+        "risk_level": "中",
+        "workflow_id": "brand-launch"
+      },
+      {
+        "scene_name": "研究与办公汇报",
+        "confidence": 48,
+        "risk_level": "中",
+        "workflow_id": "prd-writing"
+      }
+    ],
+    "selected_workflow_id": "prd-writing",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:33:45.359Z"
+  },
+  {
+    "id": "285d85b6-b84c-4465-a8f4-ac25d8d08864",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 87,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:26:31.062Z"
+  },
+  {
+    "id": "1834b521-077d-472d-8740-e5e0c4875152",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 87,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:16:39.145Z"
+  },
+  {
+    "id": "34db9afb-83cc-430c-bc7a-a65dca83485e",
+    "task_hash": "228614316b3edf8bec15f54d",
+    "inferred_scenes": [
+      {
+        "scene_name": "合同风险分析",
+        "confidence": 74,
+        "risk_level": "高",
+        "workflow_id": "contract-risk-review"
+      }
+    ],
+    "selected_workflow_id": "contract-risk-review",
+    "risk_level": "高",
+    "created_at": "2026-05-20T13:16:14.652Z"
+  },
+  {
+    "id": "5c551444-b311-44fd-afac-81c2a8c4a3c8",
+    "task_hash": "111c168c921b483b28bc844a",
+    "inferred_scenes": [
+      {
+        "scene_name": "电商商品上新",
+        "confidence": 96,
+        "risk_level": "中",
+        "workflow_id": "ecommerce-product-launch"
+      },
+      {
+        "scene_name": "短视频账号启动",
+        "confidence": 55,
+        "risk_level": "低",
+        "workflow_id": "short-video-account"
+      }
+    ],
+    "selected_workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "created_at": "2026-05-20T13:15:42.936Z"
+  },
+  {
+    "id": "ceec5dba-b26e-40ce-9038-0bc1751a7486",
+    "task_hash": "228614316b3edf8bec15f54d",
+    "inferred_scenes": [
+      {
+        "scene_name": "合同风险分析",
+        "confidence": 74,
+        "risk_level": "高",
+        "workflow_id": "contract-risk-review"
+      }
+    ],
+    "selected_workflow_id": "contract-risk-review",
+    "risk_level": "高",
+    "created_at": "2026-05-20T13:14:56.091Z"
+  },
+  {
+    "id": "2155dc96-3d26-4946-b2ff-eee6c79a9e1e",
+    "task_hash": "fb37fe92fe2ecb56eab1e7aa",
+    "inferred_scenes": [
+      {
+        "scene_name": "本地生活小红书运营",
+        "confidence": 87,
+        "risk_level": "低",
+        "workflow_id": "local-xiaohongshu-growth"
+      }
+    ],
+    "selected_workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "created_at": "2026-05-20T13:14:56.088Z"
+  }
+]

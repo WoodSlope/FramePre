@@ -1,0 +1,116 @@
+[
+  {
+    "id": "local-xiaohongshu-growth",
+    "name": "小红书本地店推广流程",
+    "scene": "本地生活营销 / 小红书内容运营",
+    "description": "适合门店、课程、服务型商家从定位到发布复盘的内容获客。",
+    "target_user": "个人创作者、本地生活运营、小团队老板",
+    "status": "active",
+    "stage_ids": [
+      "lxg-01",
+      "lxg-02",
+      "lxg-03",
+      "lxg-04",
+      "lxg-05",
+      "lxg-06",
+      "lxg-07"
+    ]
+  },
+  {
+    "id": "ecommerce-product-launch",
+    "name": "电商商品上新流程",
+    "scene": "电商品牌启动 / 商品详情页 / 短视频推广",
+    "description": "适合把商品资料转成标题、主图、详情页、短视频和客服话术。",
+    "target_user": "电商运营、品牌主理人、内容团队",
+    "status": "active",
+    "stage_ids": [
+      "epl-01",
+      "epl-02",
+      "epl-03",
+      "epl-04",
+      "epl-05",
+      "epl-06",
+      "epl-07",
+      "epl-08",
+      "epl-09"
+    ]
+  },
+  {
+    "id": "contract-risk-review",
+    "name": "合同风险分析流程",
+    "scene": "合同风险分析 / 商业文档审阅",
+    "description": "适合先脱敏、再做条款摘要、风险定位和人工确认清单。",
+    "target_user": "小团队老板、运营、法务协作人员",
+    "status": "active",
+    "stage_ids": [
+      "crr-01",
+      "crr-02",
+      "crr-03",
+      "crr-04",
+      "crr-05"
+    ]
+  },
+  {
+    "id": "code-debugging",
+    "name": "代码报错排查流程",
+    "scene": "代码调试 / 构建失败 / 测试修复",
+    "description": "适合把错误日志、环境和复现步骤整理成可执行的调试路径。",
+    "target_user": "研发、产品技术人员、学生",
+    "status": "active",
+    "stage_ids": [
+      "cd-01",
+      "cd-02",
+      "cd-03",
+      "cd-04",
+      "cd-05"
+    ]
+  },
+  {
+    "id": "prd-writing",
+    "name": "产品需求文档流程",
+    "scene": "PRD / 产品方案 / 原型文案",
+    "description": "适合从目标、用户、范围、流程、验收标准到测试用例生成 PRD。",
+    "target_user": "产品经理、设计、研发、小团队老板",
+    "status": "active",
+    "stage_ids": [
+      "prd-01",
+      "prd-02",
+      "prd-03",
+      "prd-04",
+      "prd-05",
+      "prd-06"
+    ]
+  },
+  {
+    "id": "brand-launch",
+    "name": "新品牌启动流程",
+    "scene": "品牌定位 / 内容启动 / 市场验证",
+    "description": "适合从人群、定位、竞品、内容矩阵到第一轮推广计划。",
+    "target_user": "个人创作者、品牌主理人、小团队",
+    "status": "active",
+    "stage_ids": [
+      "bl-01",
+      "bl-02",
+      "bl-03",
+      "bl-04",
+      "bl-05",
+      "bl-06"
+    ]
+  },
+  {
+    "id": "short-video-account",
+    "name": "短视频账号启动流程",
+    "scene": "短视频账号 / 内容运营 / 视频脚本",
+    "description": "适合从账号定位、选题、脚本、素材生成到发布复盘。",
+    "target_user": "个人创作者、运营、电商团队",
+    "status": "active",
+    "stage_ids": [
+      "sva-01",
+      "sva-02",
+      "sva-03",
+      "sva-04",
+      "sva-05",
+      "sva-06"
+    ]
+  }
+]

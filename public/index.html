@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FramePre</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">AI</div>
+          <div>
+            <h1>FramePre</h1>
+            <p>MVP v0.1</p>
+          </div>
+        </div>
+
+        <nav class="nav-list" aria-label="页面">
+          <button class="nav-item active" type="button" data-view="triage">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h10M4 19h7" /></svg>
+            </span>
+            <span>任务分诊</span>
+          </button>
+          <button class="nav-item" type="button" data-view="tools">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M7 16h10" /></svg>
+            </span>
+            <span>工具库</span>
+          </button>
+          <button class="nav-item" type="button" data-view="admin">
+            <span class="icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M9 17h6" /></svg>
+            </span>
+            <span>配置后台</span>
+          </button>
+        </nav>
+
+        <div class="privacy-box">
+          <strong>隐私策略</strong>
+          <p>静态版不上传任务原文，分析在浏览器内完成；反馈只保存在当前浏览器。</p>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <section class="view active" id="view-triage" aria-labelledby="triage-title">
+          <div class="workspace-grid">
+            <section class="task-panel" aria-labelledby="triage-title">
+              <div class="section-heading">
+                <span class="eyebrow">任务输入</span>
+                <h2 id="triage-title">告诉我你想完成什么任务</h2>
+              </div>
+
+              <form id="task-form" class="task-form">
+                <label class="sr-only" for="task-input">任务描述</label>
+                <textarea id="task-input" rows="8" placeholder="例如：我想给一个新开的咖啡店做小红书推广"></textarea>
+                <div class="form-actions">
+                  <button class="primary-button" type="submit">
+                    <span class="icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+                    </span>
+                    <span>分析任务</span>
+                  </button>
+                  <button class="ghost-button" id="reset-button" type="button">
+                    <span class="icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6M5 15a7 7 0 0 0 11 3M19 9A7 7 0 0 0 8 6" /></svg>
+                    </span>
+                    <span>重新分析</span>
+                  </button>
+                </div>
+              </form>
+
+              <div class="examples" aria-label="示例任务">
+                <button type="button">我要帮一家瑜伽馆做小红书引流</button>
+                <button type="button">帮我看看这份合作合同有没有风险</button>
+                <button type="button">我的 Next.js 项目构建失败，怎么排查？</button>
+                <button type="button">我要给一个宠物烘干箱做淘宝详情页和短视频推广</button>
+                <button type="button">我要写一个 AI 写作工具的产品需求文档</button>
+                <button type="button">我要做一个短视频账号</button>
+              </div>
+            </section>
+
+            <section class="result-panel" aria-live="polite">
+              <div class="empty-state" id="empty-state">
+                <div class="empty-visual" aria-hidden="true">
+                  <svg viewBox="0 0 220 160">
+                    <rect x="18" y="22" width="184" height="116" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+                    <path d="M48 58h64M48 78h104M48 98h80" stroke="#64748b" stroke-width="7" stroke-linecap="round" />
+                    <circle cx="162" cy="62" r="18" fill="#14b8a6" opacity="0.18" />
+                    <path d="M155 62l5 5 11-13" stroke="#0f766e" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M134 112h38" stroke="#f59e0b" stroke-width="7" stroke-linecap="round" />
+                  </svg>
+                </div>
+                <h3>输入任务后生成分诊结果</h3>
+                <p>系统会推测场景、风险等级、推荐流程，并给出每个阶段的工具和 prompt。</p>
+              </div>
+
+              <div class="analysis-state hidden" id="analysis-state">
+                <div class="summary-strip">
+                  <div>
+                    <span class="eyebrow">推荐流程</span>
+                    <h2 id="suggested-workflow-name">-</h2>
+                  </div>
+                  <div class="risk-pill" id="global-risk">风险 -</div>
+                </div>
+
+                <div class="risk-note" id="risk-note"></div>
+
+                <section class="profile-section" aria-labelledby="profile-title">
+                  <div class="section-heading compact">
+                    <h3 id="profile-title">任务画像</h3>
+                    <p>系统先拆解任务维度，再用画像和规则共同推测场景。</p>
+                  </div>
+                  <div class="profile-grid" id="profile-grid"></div>
+                  <p class="reference-note">关键词和任务画像仅用于生成初步框架参考，结果可能包含系统推测。请根据你的真实目标选择或调整流程。</p>
+                </section>
+
+                <section class="clarify-section hidden" id="clarify-section" aria-labelledby="clarify-title">
+                  <div class="section-heading compact">
+                    <h3 id="clarify-title">需要你确认一下</h3>
+                    <p id="clarify-reason"></p>
+                  </div>
+                  <div class="clarify-options" id="clarify-options"></div>
+                </section>
+
+                <section class="scenario-section" aria-labelledby="scenario-title">
+                  <div class="section-heading compact">
+                    <h3 id="scenario-title">推测场景</h3>
+                    <p>系统不能替你最终决定，请确认更接近的任务类型。</p>
+                  </div>
+                  <div class="scenario-list" id="scenario-list"></div>
+                </section>
+
+                <section class="layers-section" aria-labelledby="layers-title">
+                  <div class="section-heading compact">
+                    <h3 id="layers-title">推荐分层</h3>
+                  </div>
+                  <div class="layer-list" id="layer-list"></div>
+                </section>
+              </div>
+            </section>
+          </div>
+
+          <section class="workflow-section hidden" id="workflow-section" aria-labelledby="workflow-title">
+            <div class="workflow-header">
+              <div>
+                <span class="eyebrow">流程地图</span>
+                <h2 id="workflow-title">-</h2>
+                <p id="workflow-description">-</p>
+              </div>
+              <div class="workflow-meta">
+                <span id="workflow-scene">-</span>
+                <span id="workflow-target">-</span>
+              </div>
+            </div>
+            <div class="stage-list" id="stage-list"></div>
+          </section>
+        </section>
+
+        <section class="view" id="view-tools" aria-labelledby="tools-title">
+          <div class="library-layout">
+            <section class="filter-panel" aria-label="工具筛选">
+              <div class="section-heading">
+                <span class="eyebrow">工具库</span>
+                <h2 id="tools-title">可维护工具清单</h2>
+              </div>
+              <div class="filter-grid">
+                <label>
+                  <span>关键词</span>
+                  <input id="tool-q" type="search" placeholder="搜索工具、类型或标签" />
+                </label>
+                <label>
+                  <span>工具类型</span>
+                  <select id="tool-category"></select>
+                </label>
+                <label>
+                  <span>地区适配</span>
+                  <select id="tool-region">
+                    <option value="">全部</option>
+                    <option value="cn">中国大陆优先</option>
+                    <option value="global">国际工具</option>
+                  </select>
+                </label>
+                <label>
+                  <span>使用成本</span>
+                  <select id="tool-cost">
+                    <option value="">全部</option>
+                    <option value="free">免费</option>
+                    <option value="low">低</option>
+                    <option value="medium">中</option>
+                    <option value="high">高</option>
+                  </select>
+                </label>
+                <label>
+                  <span>隐私风险</span>
+                  <select id="tool-risk">
+                    <option value="">全部</option>
+                    <option value="low">低</option>
+                    <option value="medium">中</option>
+                    <option value="high">高</option>
+                  </select>
+                </label>
+                <label>
+                  <span>支持 API</span>
+                  <select id="tool-api">
+                    <option value="">全部</option>
+                    <option value="true">是</option>
+                    <option value="false">否</option>
+                  </select>
+                </label>
+                <label>
+                  <span>企业合规</span>
+                  <select id="tool-enterprise">
+                    <option value="">全部</option>
+                    <option value="true">是</option>
+                    <option value="false">谨慎</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+            <section class="tool-results">
+              <div class="result-toolbar">
+                <strong id="tool-count">0 个工具</strong>
+                <button class="ghost-button compact-button" id="clear-tool-filters" type="button">
+                  <span class="icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12" /></svg>
+                  </span>
+                  <span>清空筛选</span>
+                </button>
+              </div>
+              <div class="tool-grid" id="tool-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="view-admin" aria-labelledby="admin-title">
+          <div class="admin-layout">
+            <section class="admin-summary">
+              <div class="section-heading">
+                <span class="eyebrow">后台管理</span>
+                <h2 id="admin-title">配置文件概览</h2>
+              </div>
+              <div class="metric-grid" id="metric-grid"></div>
+            </section>
+
+            <section class="admin-section">
+              <div class="section-heading compact">
+                <h3>工具管理</h3>
+                <p>来自 data/tools.json，可维护名称、官网链接、标签、地区、成本、风险、API 和合规状态。</p>
+              </div>
+              <div class="admin-table-wrap">
+                <table class="admin-table" id="admin-tools-table"></table>
+              </div>
+            </section>
+
+            <section class="admin-section">
+              <div class="section-heading compact">
+                <h3>流程模板管理</h3>
+                <p>来自 data/workflows.json 和 data/stages.json，每个阶段绑定工具、风险提示和 prompt 模板。</p>
+              </div>
+              <div class="admin-table-wrap">
+                <table class="admin-table" id="admin-workflows-table"></table>
+              </div>
+            </section>
+
+            <section class="admin-section">
+              <div class="section-heading compact">
+                <h3>推荐规则管理</h3>
+                <p>来自 data/routing-rules.json，通过关键词、风险等级和流程映射完成 MVP 路由。</p>
+              </div>
+              <div class="admin-table-wrap">
+                <table class="admin-table" id="admin-rules-table"></table>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <template id="tool-card-template">
+      <article class="tool-card">
+        <div class="tool-card-top">
+          <div>
+            <h3></h3>
+            <p class="tool-category"></p>
+          </div>
+          <span class="region-badge"></span>
+        </div>
+        <p class="tool-fit"></p>
+        <div class="tag-row"></div>
+        <dl class="tool-meta">
+          <div><dt>成本</dt><dd class="cost"></dd></div>
+          <div><dt>风险</dt><dd class="risk"></dd></div>
+          <div><dt>API</dt><dd class="api"></dd></div>
+          <div><dt>合规</dt><dd class="enterprise"></dd></div>
+        </dl>
+        <a class="open-link" target="_blank" rel="noreferrer">
+          <span class="icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8" /></svg>
+          </span>
+          <span>打开官网</span>
+        </a>
+      </article>
+    </template>
+
+    <script src="./app.js" type="module"></script>
+  </body>
+</html>

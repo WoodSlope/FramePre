@@ -1,0 +1,90 @@
+[
+  {
+    "id": "contract",
+    "scene_name": "合同风险分析",
+    "workflow_id": "contract-risk-review",
+    "risk_level": "高",
+    "task_types": ["法律", "办公"],
+    "output_forms": ["文字", "表格"],
+    "keywords": ["合同", "协议", "条款", "法务", "风险", "违约", "合作协议", "审阅", "审核"],
+    "reason": "任务包含合同或条款审阅，通常涉及商业机密、责任边界和法律风险。",
+    "risk_note": "该任务可能包含客户隐私或商业机密，不建议使用不明中转 API。建议使用官方 API、云厂商模型服务或公司内部 AI Gateway，并安排法务复核。"
+  },
+  {
+    "id": "code",
+    "scene_name": "代码报错排查",
+    "workflow_id": "code-debugging",
+    "risk_level": "中",
+    "task_types": ["编程"],
+    "output_forms": ["代码", "文字"],
+    "keywords": ["代码", "报错", "bug", "构建失败", "Next.js", "React", "接口", "API", "日志", "测试", "debug", "npm", "pnpm", "TypeScript", "数据库"],
+    "reason": "任务指向代码、构建、运行日志或调试，需要按错误信息、依赖和代码定位来处理。",
+    "risk_note": "代码任务可能包含私有仓库、密钥和内部系统信息。粘贴给外部工具前请移除 token、密钥、客户数据和内部域名。"
+  },
+  {
+    "id": "ecommerce",
+    "scene_name": "电商商品上新",
+    "workflow_id": "ecommerce-product-launch",
+    "risk_level": "中",
+    "task_types": ["运营", "写作", "设计", "视频"],
+    "output_forms": ["文字", "图片", "视频"],
+    "keywords": ["淘宝", "天猫", "京东", "拼多多", "电商", "商品", "上新", "详情页", "主图", "带货", "客服", "SKU", "卖点", "短视频推广"],
+    "reason": "任务涉及商品资料、详情页、主图、短视频或客服话术，适合走电商上新工作流。",
+    "risk_note": "该任务常包含供应链、成本和客户数据。公开文案风险较低，订单、客服和投放明细建议脱敏。"
+  },
+  {
+    "id": "xiaohongshu-local",
+    "scene_name": "本地生活小红书运营",
+    "workflow_id": "local-xiaohongshu-growth",
+    "risk_level": "低",
+    "task_types": ["运营", "写作", "设计"],
+    "output_forms": ["文字", "图片", "视频"],
+    "keywords": ["小红书", "门店", "本地", "探店", "引流", "咖啡店", "瑜伽馆", "餐厅", "美甲", "美容", "获客", "附近", "同城"],
+    "reason": "任务面向本地门店或小红书内容获客，核心是定位、选题、文案、素材和复盘。",
+    "risk_note": "公开营销文案风险较低，可优先使用低成本工具；涉及顾客信息、会员数据和订单时请脱敏。"
+  },
+  {
+    "id": "prd",
+    "scene_name": "产品需求文档",
+    "workflow_id": "prd-writing",
+    "risk_level": "中",
+    "task_types": ["产品", "办公", "研发"],
+    "output_forms": ["文字", "表格"],
+    "keywords": ["PRD", "产品需求", "需求文档", "原型", "用户流程", "功能设计", "验收标准", "测试用例", "产品方案", "MVP"],
+    "reason": "任务要求产出产品需求或方案，需要从目标、流程、功能、验收和测试逐步拆解。",
+    "risk_note": "如包含未发布产品战略、客户名单、营收数据或内部路线图，建议使用企业合规渠道或先脱敏。"
+  },
+  {
+    "id": "short-video",
+    "scene_name": "短视频账号启动",
+    "workflow_id": "short-video-account",
+    "risk_level": "低",
+    "task_types": ["视频", "运营", "写作"],
+    "output_forms": ["视频", "文字"],
+    "keywords": ["短视频", "抖音", "视频号", "B站", "账号", "口播", "脚本", "剪辑", "涨粉", "直播", "分镜"],
+    "reason": "任务围绕短视频账号或视频内容，需要账号定位、选题、脚本、素材和复盘。",
+    "risk_note": "脚本和公开内容风险较低；涉及真实人物、客户案例或私信时请匿名化处理。"
+  },
+  {
+    "id": "brand",
+    "scene_name": "新品牌启动",
+    "workflow_id": "brand-launch",
+    "risk_level": "中",
+    "task_types": ["运营", "写作", "设计"],
+    "output_forms": ["文字", "图片"],
+    "keywords": ["品牌", "定位", "新品牌", "创业", "主理人", "品牌名", "市场验证", "内容矩阵", "宠物用品", "咖啡品牌", "美妆品牌"],
+    "reason": "任务涉及品牌从 0 到 1 的定位、市场研究、内容和验证计划。",
+    "risk_note": "未发布的商业计划、供应链和成本信息具有商业敏感性，建议摘要化输入。"
+  },
+  {
+    "id": "research-office",
+    "scene_name": "研究与办公汇报",
+    "workflow_id": "prd-writing",
+    "risk_level": "中",
+    "task_types": ["办公", "数据", "写作"],
+    "output_forms": ["文字", "PPT", "表格"],
+    "keywords": ["PPT", "汇报", "论文", "阅读", "调研", "总结", "报告", "竞品分析", "学习计划", "简历"],
+    "reason": "任务偏研究、办公或汇报产出，可先借用 PRD 式结构化流程完成资料整理和输出。",
+    "risk_note": "内部汇报、简历和论文材料可能包含个人或公司信息，请按公开程度选择工具。"
+  }
+]
